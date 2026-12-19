@@ -6,7 +6,7 @@
 { lib, pkgs, ... }:
 
 let
-  version = "426";
+  version = "427";
 
   signalshell = pkgs.stdenvNoCC.mkDerivation {
     pname = "signalshell";
@@ -15,7 +15,7 @@ let
     # CGO_ENABLED=0, so the release binary is static: no patchelf, no libc.
     src = pkgs.fetchurl {
       url = "https://signalshell.com/releases/${version}/signalshell-linux-amd64";
-      hash = "sha256-bC+pcVim4NqmSnotdvOF8eLnldqrmhv1vi5GfufSQgU=";
+      hash = "sha256-x4IBQb1T16IWAioL4aLIEc//+rYbMimgKnweR0nOz2g=";
     };
 
     dontUnpack = true;
